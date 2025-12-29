@@ -1,0 +1,32 @@
+
+
+.containerss{
+/* 
+  animation-name: expand;
+  animation-duration: 5s;
+  animation-timing-function: ease-in-out ;
+  animation-iteration-count: infinite;
+  animation-direction: alternate; */
+
+background-color: #cfc5a1;
+
+
+}
+
+
+
+
+.image{
+    /* margin-left: 3%; */
+    height: 500px;
+    width: 700px;
+
+    
+}
+
+
+.text{
+    font-size: 90px;
+      font-family: "Roboto", "Tinos" ;
+
+}
